@@ -1,0 +1,66 @@
+
+/* CSS for active link */
+/* Active link styles */
+/* Active link styles */
+.active-link {
+  color: #007bff !important; /* Blue color for active link */
+  font-weight: bold; /* Make active link bold */
+  text-decoration: none; /* Remove underline */
+  border-bottom: 3px solid #007bff; /* Add a blue underline for active state */
+  padding-bottom: 0.3rem; /* Extra space for the underline */
+  transition: color 0.3s ease, border-color 0.3s ease; /* Smooth transition for color and underline */
+}
+
+/* Nav item styling */
+.nav-item {
+  padding: 0.5rem 1rem; /* Add padding to links for better click area */
+  transition: all 0.2s ease; /* Smooth transition for hover and active states */
+}
+
+
+
+/* Remove underline from regular links */
+.nav-item a {
+  text-decoration: none; /* Remove default underline */
+}
+/* ===== Stylish Table Design ===== */
+.custom-table {
+  border-collapse: separate;
+  border-spacing: 0 12px; /* row gap between rows */
+}
+
+.custom-table thead {
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.custom-table tbody tr {
+  background: #ffffff;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  transition: all 0.2s ease-in-out;
+}
+
+.custom-table tbody tr:hover {
+  transform: scale(1.01);
+  background: #f8f9fa;
+}
+
+.custom-table td,
+.custom-table th {
+  vertical-align: middle !important;
+  padding: 14px;
+  border: none !important;
+}
+
+.custom-table td:first-child,
+.custom-table th:first-child {
+  border-radius: 12px 0 0 12px;
+}
+
+.custom-table td:last-child,
+.custom-table th:last-child {
+  border-radius: 0 12px 12px 0;
+}

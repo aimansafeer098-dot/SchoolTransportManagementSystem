@@ -1,0 +1,13 @@
+.feature-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+  background: #f8f9fa;
+}
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.2);
+}
+.hero-section h1,
+.hero-section p {
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}

@@ -1,0 +1,165 @@
+/* home.css */
+
+/* ---------- Root Variables ---------- */
+:root {
+  --background: hsl(220, 25%, 97%);
+  --foreground: hsl(220, 30%, 15%);
+
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(220, 30%, 15%);
+
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(220, 30%, 15%);
+
+  --primary: hsl(217, 91%, 60%);
+  --primary-foreground: hsl(0, 0%, 98%);
+
+  --secondary: hsl(210, 40%, 96%);
+  --secondary-foreground: hsl(220, 30%, 25%);
+
+  --muted: hsl(210, 40%, 94%);
+  --muted-foreground: hsl(215, 20%, 55%);
+
+  --accent: hsl(35, 95%, 65%);
+  --accent-foreground: hsl(0, 0%, 15%);
+
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+
+  --border: hsl(214, 31%, 91%);
+  --input: hsl(214, 31%, 91%);
+  --ring: hsl(217, 91%, 60%);
+
+  --radius: 0.75rem;
+
+  /* Custom design tokens */
+  --gradient-primary: linear-gradient(135deg, hsl(217, 91%, 60%) 0%, hsl(217, 91%, 70%) 100%);
+  --gradient-hero: linear-gradient(135deg, hsl(217, 91%, 60%) 0%, hsl(35, 95%, 65%) 100%);
+  --gradient-card: linear-gradient(145deg, hsl(0, 0%, 100%) 0%, hsl(210, 40%, 98%) 100%);
+
+  --shadow-elegant: 0 10px 30px -10px hsla(217, 91%, 60%, 0.2);
+  --shadow-glow: 0 0 40px hsla(217, 91%, 60%, 0.15);
+
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* ---------- Global Reset ---------- */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---------- Hero Section ---------- */
+.hero-section {
+  background: var(--gradient-hero);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 2rem;
+  color: white;
+}
+
+.hero-text {
+  flex: 1;
+  z-index: 1;
+}
+
+.hero-image {
+  flex: 1;
+  text-align: right;
+  animation: fadeInRight 1.5s ease-in-out;
+}
+
+.hero-image img {
+  width: 80%;
+  border-radius: 1rem;
+  box-shadow: var(--shadow-glow);
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ---------- Feature Cards ---------- */
+.feature-card {
+  background: var(--gradient-card);
+  border-radius: 1rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-elegant);
+  transition: var(--transition-smooth);
+}
+
+.feature-card:hover {
+  transform: translateY(-0.5rem);
+  box-shadow: var(--shadow-glow);
+}
+
+/* ---------- Login Button ---------- */
+.login-button {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 3rem;
+  padding: 1.125rem 2.25rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  box-shadow: var(--shadow-elegant);
+  transition: var(--transition-smooth);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.login-button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* ---------- Dropdown ---------- */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.75rem;
+  min-width: 17.5rem;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-glow);
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.dropdown-item {
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  color: var(--foreground);
+  font-weight: 500;
+}
+
+.dropdown-item:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.dropdown-item:hover {
+  background: var(--secondary);
+}
